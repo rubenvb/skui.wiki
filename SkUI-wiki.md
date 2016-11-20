@@ -15,7 +15,7 @@ It contains lifetime-tracking signals, change-signalling properties, application
 
 > Heavily WIP, but has finished features.
 
-### Finished[^1]
+### Finished*
 
  - Signals: `skui::core::signal` 
  - Properties: `skui::core::property` is a simple value wrapper that uses a `changed` signal to broadcast any value changes it undergoes (through assignment only, tracking member function call changes is virtually impossible and out of scope for this class).
@@ -45,7 +45,6 @@ It contains lifetime-tracking signals, change-signalling properties, application
 `skui::network` will contain networking abstraction. Currently, it seems like the Boost-less ASIO library is the proper way to handle this.
 
 > Work hasn't started on this component.
-[^1] Finished means works as developed against the unit test accompanying the feature. Any other behaviour may or may not work out of the box. Finished does not mean "API-stable" or "feature-complete".
 
 # Design notes
 
@@ -59,3 +58,5 @@ In the event Boost will be used in SkUI, it will be as a build-time dependency o
 ## The choice of Skia vs <other graphics library>
 
 Skia, at the time of project conception, was the only library that fullfilled the cross-platform graphics promise, along with the guarantee that it will be developed for the coming years, due to the solid backing and integration by Google/Mozilla. `nanovg` was another library that might provide the necessary groundwork, and might be easier to handle, though it's lacking in features with respect to Skia. Suggestions welcome. The closer to the bare metal, the better, I suppose.
+
+* Finished means works as developed against the unit test accompanying the feature. Any other behaviour may or may not work out of the box. Finished does not mean "API-stable" or "feature-complete".
