@@ -55,8 +55,10 @@ Boost is a good candidate to fill up many gaps in the SkUI Core, save for one re
 The assumed complexity of the Boost library isn't the main reason the choice to not use Boost, but due to the sheer size and the resulting compilation speed, Boost will not be used in SkUI unless there is a very good reason to do so.
 In the event Boost will be used in SkUI, it will be as a build-time dependency only, *i.e.* nothing of Boost can leak out of the interface.
 
-## The choice of Skia vs <other graphics library>
+## The choice of Skia vs *other graphics library*
 
 Skia, at the time of project conception, was the only library that fullfilled the cross-platform graphics promise, along with the guarantee that it will be developed for the coming years, due to the solid backing and integration by Google/Mozilla. `nanovg` was another library that might provide the necessary groundwork, and might be easier to handle, though it's lacking in features with respect to Skia. Suggestions welcome. The closer to the bare metal, the better, I suppose.
 
-* Finished means works as developed against the unit test accompanying the feature. Any other behaviour may or may not work out of the box. Finished does not mean "API-stable" or "feature-complete".
+---
+
+\* Finished means works as developed against the unit test accompanying the feature. Any other behaviour may or may not work out of the box. Finished does not mean "API-stable" or "feature-complete".
